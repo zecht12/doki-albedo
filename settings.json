@@ -13,25 +13,16 @@
     "git.autofetch": true,
     "workbench.iconTheme": "material-icon-theme",
 
-<<<<<<< HEAD
     // Stiker chibi di kanan bawah
     "doki.sticker.path": "C:\\Users\\zecht\\Pictures\\albedo-chibi-aura.gif",
     "doki.sticker.css": "background-position: 98% 100%; background-size: 165px;",
 
     // Layar kosong (semua tab ditutup)
-=======
-    "doki.sticker.path": "C:\\Users\\zecht\\Pictures\\albedo-chibi-aura.gif",
-    "doki.sticker.css": "background-position: 98% 100%; background-size: 165px;",
-
->>>>>>> db5d55936e4b2bd5109fc86252e1bf582d577578
     "doki.background.enabled": true,
     "doki.background.path": "C:\\Users\\zecht\\Pictures\\Gemini_Generated_Image (1).jpeg",
     "doki.background.anchor": "center",
 
-<<<<<<< HEAD
     // Di belakang kode
-=======
->>>>>>> db5d55936e4b2bd5109fc86252e1bf582d577578
     "doki.wallpaper.enabled": true,
     "doki.wallpaper.path": "C:\\Users\\zecht\\Pictures\\albedo-wallpaper-v2.png",
 
