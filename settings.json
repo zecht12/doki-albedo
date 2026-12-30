@@ -19,7 +19,7 @@
 
     // Layar kosong (semua tab ditutup)
     "doki.background.enabled": true,
-    "doki.background.path": "C:\\Users\\zecht\\Pictures\\Gemini_Generated_Image (1).jpeg",
+    "doki.background.path": "C:\\Users\\zecht\\Pictures\\background.jpeg",
     "doki.background.anchor": "center",
 
     // Di belakang kode
