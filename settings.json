@@ -1,0 +1,92 @@
+{
+    "files.autoSave": "afterDelay",
+    "explorer.confirmDelete": false,
+    "terminal.integrated.enableMultiLinePasteWarning": "never",
+    "editor.wordWrap": "on",
+    "files.associations": {
+        ".env*": "dotenv"
+    },
+    "chat.editor.wordWrap": "on",
+    "dotenv.enableAutocloaking": true,
+    "git.enableSmartCommit": true,
+    "security.workspace.trust.untrustedFiles": "open",
+    "git.autofetch": true,
+    "workbench.iconTheme": "material-icon-theme",
+
+    "doki.sticker.path": "C:\\Users\\zecht\\Pictures\\albedo-chibi-aura.gif",
+    "doki.sticker.css": "background-position: 98% 100%; background-size: 165px;",
+
+    "doki.background.enabled": true,
+    "doki.background.path": "C:\\Users\\zecht\\Pictures\\Gemini_Generated_Image (1).jpeg",
+    "doki.background.anchor": "center",
+
+    "doki.wallpaper.enabled": true,
+    "doki.wallpaper.path": "C:\\Users\\zecht\\Pictures\\albedo-wallpaper-v2.png",
+
+    "workbench.colorTheme": "5412c41d-f76b-4488-85a7-1ae1a63bbfcc",
+    "workbench.colorCustomizations": {
+        "editor.background": "#150F24",
+        "editorGutter.background": "#150F24",
+        "minimap.background": "#150F24",
+        "breadcrumb.background": "#150F24",
+        "editorGroupHeader.tabsBackground": "#120D1F",
+        "editorGroup.border": "#291F42",
+        "editorLineNumber.foreground": "#5E5280",
+        "editorLineNumber.activeForeground": "#C3A6EE",
+        "editorCursor.foreground": "#C3A6EE",
+        "editor.selectionBackground": "#70558F88",
+        "editor.lineHighlightBackground": "#291F4266",
+        "editorWidget.background": "#1D1533",
+        "input.background": "#1D1533",
+        "dropdown.background": "#1D1533",
+        "activityBar.background": "#120D1F",
+        "activityBar.foreground": "#C3A6EE",
+        "activityBar.inactiveForeground": "#8F819F",
+        "sideBar.background": "#120D1F",
+        "sideBarSectionHeader.background": "#1D1533",
+        "panel.background": "#150F24",
+        "panel.border": "#291F42",
+        "statusBar.background": "#291F42",
+        "statusBar.foreground": "#F0EAF7",
+        "statusBar.noFolderBackground": "#291F42",
+        "tab.activeBackground": "#291F42",
+        "tab.activeBorderTop": "#A98BD6",
+        "tab.inactiveBackground": "#120D1F",
+        "titleBar.activeBackground": "#120D1F",
+        "titleBar.inactiveBackground": "#120D1F",
+        "list.activeSelectionBackground": "#342952",
+        "list.hoverBackground": "#291F42",
+        "badge.background": "#A98BD6",
+        "badge.foreground": "#150F24",
+        "button.background": "#594279",
+        "focusBorder": "#A98BD6"
+    },
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": ["comment", "punctuation.definition.comment"],
+                "settings": { "foreground": "#91859F", "fontStyle": "italic" }
+            },
+            {
+                "scope": ["keyword", "storage.type", "storage.modifier"],
+                "settings": { "foreground": "#BDA3F4" }
+            },
+            {
+                "scope": ["string", "string.quoted"],
+                "settings": { "foreground": "#D7C2EE" }
+            },
+            {
+                "scope": ["entity.name.function", "support.function", "meta.function-call"],
+                "settings": { "foreground": "#E3ACCA" }
+            },
+            {
+                "scope": ["entity.name.type", "support.type", "entity.name.class", "entity.name.interface"],
+                "settings": { "foreground": "#C6B3F5" }
+            },
+            {
+                "scope": ["constant.numeric", "constant.language", "constant.other"],
+                "settings": { "foreground": "#E8B4C7" }
+            }
+        ]
+    }
+}
